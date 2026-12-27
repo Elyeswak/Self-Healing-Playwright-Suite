@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Test dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Test dashboard</h1>
+      <p>Self-healing Playwright suite for demos.bellatrix.solutions</p>
+    </header>
+
+    <main hidden>
+      <div class="filters">
+        <label>Runs <select id="range"><option value="10">Last 10</option><option value="30" selected>Last 30</option><option value="100">Last 100</option></select></label>
+        <label>Branch <select id="branch"><option value="">All branches</option></select></label>
+      </div>
+
+      <section aria-labelledby="latest-title">
+        <h2 id="latest-title">Latest run</h2>
+        <div id="tiles" class="tiles"></div>
+      </section>
+
+      <div class="charts">
+        <section class="card" aria-labelledby="rate-title">
+          <h2 id="rate-title">Pass rate per run</h2>
+          <div id="rate-chart" class="chart"></div>
+        </section>
+        <section class="card" aria-labelledby="healed-title">
+          <h2 id="healed-title">Healed tests per run</h2>
+          <div id="healed-chart" class="chart"></div>
+        </section>
+      </div>
+
+      <section class="card" aria-labelledby="drift-title">
+        <h2 id="drift-title">Locators that needed healing</h2>
+        <p class="note">Update these in the page objects. “Simulated” means a test changed the page on purpose to exercise healing.</p>
+        <div id="drift" class="scroll"></div>
+      </section>
+
+      <section class="card" aria-labelledby="runs-title">
+        <h2 id="runs-title">Runs</h2>
+        <div id="runs" class="scroll"></div>
+      </section>
+
+      <section class="card" aria-labelledby="tests-title">
+        <h2 id="tests-title" tabindex="-1">Tests</h2>
+        <div id="tests" class="scroll"></div>
+      </section>
+    </main>
+
+    <p id="status" role="status">Loading…</p>
+    <div id="tooltip" hidden></div>
+  </body>
+</html>
