@@ -1,0 +1,11 @@
+{
+  "kind": "click",
+  "tag": "label",
+  "id": "",
+  "name": "",
+  "text": "Direct bank transfer",
+  "label": "",
+  "placeholder": "",
+  "classes": [],
+  "context": "checkout"
+}

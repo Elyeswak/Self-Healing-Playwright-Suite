@@ -1,0 +1,13 @@
+{
+  "kind": "select",
+  "tag": "select",
+  "id": "",
+  "name": "orderby",
+  "text": "",
+  "label": "Shop order",
+  "placeholder": "",
+  "classes": [
+    "orderby"
+  ],
+  "context": "woocommerce-ordering"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "text",
+  "tag": "input",
+  "id": "billing_first_name",
+  "name": "billing_first_name",
+  "text": "",
+  "label": "First name *",
+  "placeholder": "",
+  "classes": [
+    "input-text"
+  ],
+  "context": "checkout"
+}

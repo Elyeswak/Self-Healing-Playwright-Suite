@@ -1,0 +1,13 @@
+{
+  "kind": "click",
+  "tag": "a",
+  "id": "",
+  "name": "",
+  "text": "Undo?",
+  "label": "",
+  "placeholder": "",
+  "classes": [
+    "restore-item"
+  ],
+  "context": ""
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "click",
+  "tag": "a",
+  "id": "",
+  "name": "",
+  "text": "Proceed to checkout",
+  "label": "",
+  "placeholder": "",
+  "classes": [
+    "checkout-button",
+    "button",
+    "alt",
+    "wc-forward"
+  ],
+  "context": ""
+}

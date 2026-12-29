@@ -1,0 +1,13 @@
+{
+  "kind": "click",
+  "tag": "a",
+  "id": "",
+  "name": "",
+  "text": "×",
+  "label": "Remove this item",
+  "placeholder": "",
+  "classes": [
+    "remove"
+  ],
+  "context": "woocommerce-cart-form"
+}

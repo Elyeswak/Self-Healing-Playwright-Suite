@@ -1,0 +1,13 @@
+{
+  "kind": "text",
+  "tag": "input",
+  "id": "coupon_code",
+  "name": "coupon_code",
+  "text": "",
+  "label": "Coupon:",
+  "placeholder": "Coupon code",
+  "classes": [
+    "input-text"
+  ],
+  "context": "woocommerce-cart-form"
+}

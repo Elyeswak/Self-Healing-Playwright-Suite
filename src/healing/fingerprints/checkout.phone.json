@@ -1,0 +1,13 @@
+{
+  "kind": "text",
+  "tag": "input",
+  "id": "billing_phone",
+  "name": "billing_phone",
+  "text": "",
+  "label": "Phone *",
+  "placeholder": "",
+  "classes": [
+    "input-text"
+  ],
+  "context": "checkout"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "click",
+  "tag": "button",
+  "id": "",
+  "name": "add-to-cart",
+  "text": "Add to cart",
+  "label": "",
+  "placeholder": "",
+  "classes": [
+    "single_add_to_cart_button",
+    "button",
+    "alt"
+  ],
+  "context": "cart"
+}

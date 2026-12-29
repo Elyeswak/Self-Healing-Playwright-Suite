@@ -1,0 +1,15 @@
+{
+  "kind": "text",
+  "tag": "input",
+  "id": "",
+  "name": "",
+  "text": "",
+  "label": "Falcon 9 quantity",
+  "placeholder": "",
+  "classes": [
+    "input-text",
+    "qty",
+    "text"
+  ],
+  "context": "woocommerce-cart-form"
+}

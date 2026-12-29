@@ -1,0 +1,13 @@
+{
+  "kind": "click",
+  "tag": "button",
+  "id": "",
+  "name": "apply_coupon",
+  "text": "Apply coupon",
+  "label": "",
+  "placeholder": "",
+  "classes": [
+    "button"
+  ],
+  "context": "woocommerce-cart-form"
+}

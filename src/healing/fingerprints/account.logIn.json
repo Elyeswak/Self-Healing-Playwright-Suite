@@ -1,0 +1,15 @@
+{
+  "kind": "click",
+  "tag": "button",
+  "id": "",
+  "name": "login",
+  "text": "Log in",
+  "label": "",
+  "placeholder": "",
+  "classes": [
+    "woocommerce-button",
+    "button",
+    "woocommerce-form-login__submit"
+  ],
+  "context": "woocommerce-form woocommerce-form-login login"
+}

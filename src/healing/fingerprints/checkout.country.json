@@ -1,0 +1,15 @@
+{
+  "kind": "select",
+  "tag": "select",
+  "id": "billing_country",
+  "name": "billing_country",
+  "text": "",
+  "label": "Country / Region *",
+  "placeholder": "",
+  "classes": [
+    "country_to_state",
+    "country_select",
+    "select2-hidden-accessible"
+  ],
+  "context": "checkout"
+}

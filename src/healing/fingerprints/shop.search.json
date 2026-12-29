@@ -1,0 +1,13 @@
+{
+  "kind": "text",
+  "tag": "input",
+  "id": "woocommerce-product-search-field-0",
+  "name": "s",
+  "text": "",
+  "label": "Search for:",
+  "placeholder": "Search products…",
+  "classes": [
+    "search-field"
+  ],
+  "context": "woocommerce-product-search"
+}

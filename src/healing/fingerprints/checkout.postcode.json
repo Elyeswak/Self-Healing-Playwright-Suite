@@ -1,0 +1,13 @@
+{
+  "kind": "text",
+  "tag": "input",
+  "id": "billing_postcode",
+  "name": "billing_postcode",
+  "text": "",
+  "label": "Postcode / ZIP *",
+  "placeholder": "",
+  "classes": [
+    "input-text"
+  ],
+  "context": "checkout"
+}

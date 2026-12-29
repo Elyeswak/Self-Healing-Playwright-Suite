@@ -1,0 +1,13 @@
+{
+  "kind": "text",
+  "tag": "input",
+  "id": "billing_city",
+  "name": "billing_city",
+  "text": "",
+  "label": "Town / City *",
+  "placeholder": "",
+  "classes": [
+    "input-text"
+  ],
+  "context": "checkout"
+}

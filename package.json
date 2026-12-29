@@ -1,0 +1,28 @@
+{
+  "name": "self-healing-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-healing Playwright suite with a CI dashboard and automatic Jira bugs",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:ui": "playwright test --ui",
+    "test:unit": "tsx --test unit/*.test.ts",
+    "fingerprints": "tsx scripts/update-fingerprints.ts",
+    "jira:dry": "tsx scripts/jira-sync.ts --dry-run",
+    "jira:sync": "tsx scripts/jira-sync.ts",
+    "dashboard:build": "tsx scripts/publish-run.ts --site site",
+    "dashboard:serve": "tsx scripts/serve.ts site"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "click",
+  "tag": "button",
+  "id": "place_order",
+  "name": "woocommerce_checkout_place_order",
+  "text": "Place order",
+  "label": "",
+  "placeholder": "",
+  "classes": [
+    "button",
+    "alt"
+  ],
+  "context": "checkout"
+}

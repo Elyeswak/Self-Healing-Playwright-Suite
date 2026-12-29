@@ -1,0 +1,15 @@
+{
+  "kind": "text",
+  "tag": "input",
+  "id": "username",
+  "name": "username",
+  "text": "",
+  "label": "Username or email address *",
+  "placeholder": "",
+  "classes": [
+    "woocommerce-Input",
+    "woocommerce-Input--text",
+    "input-text"
+  ],
+  "context": "woocommerce-form woocommerce-form-login login"
+}

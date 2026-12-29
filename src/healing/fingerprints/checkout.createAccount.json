@@ -1,0 +1,15 @@
+{
+  "kind": "checkbox",
+  "tag": "input",
+  "id": "createaccount",
+  "name": "createaccount",
+  "text": "",
+  "label": "Create an account?",
+  "placeholder": "",
+  "classes": [
+    "woocommerce-form__input",
+    "woocommerce-form__input-checkbox",
+    "input-checkbox"
+  ],
+  "context": "checkout"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "text",
+  "tag": "input",
+  "id": "",
+  "name": "quantity",
+  "text": "",
+  "label": "Saturn V quantity",
+  "placeholder": "",
+  "classes": [
+    "input-text",
+    "qty",
+    "text"
+  ],
+  "context": "cart"
+}

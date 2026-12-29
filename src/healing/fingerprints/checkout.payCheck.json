@@ -1,0 +1,11 @@
+{
+  "kind": "click",
+  "tag": "label",
+  "id": "",
+  "name": "",
+  "text": "Check payments",
+  "label": "",
+  "placeholder": "",
+  "classes": [],
+  "context": "checkout"
+}

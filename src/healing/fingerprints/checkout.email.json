@@ -1,0 +1,13 @@
+{
+  "kind": "text",
+  "tag": "input",
+  "id": "billing_email",
+  "name": "billing_email",
+  "text": "",
+  "label": "Email address *",
+  "placeholder": "",
+  "classes": [
+    "input-text"
+  ],
+  "context": "checkout"
+}

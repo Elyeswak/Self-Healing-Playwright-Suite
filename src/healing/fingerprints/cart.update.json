@@ -1,0 +1,13 @@
+{
+  "kind": "click",
+  "tag": "button",
+  "id": "",
+  "name": "update_cart",
+  "text": "Update cart",
+  "label": "",
+  "placeholder": "",
+  "classes": [
+    "button"
+  ],
+  "context": "woocommerce-cart-form"
+}
